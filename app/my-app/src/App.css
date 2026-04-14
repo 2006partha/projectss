@@ -1,0 +1,47 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('assets/image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+.quiz-container, .start-container, .result-container {
+  max-width: 600px;
+  width: 90%;
+  margin: 20px;
+  padding: 30px;
+
+ background-color: linear-gradient(
+    rgba(28, 15, 15, 0.2),
+    rgba(47, 45, 45, 0.2)
+  );
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 1);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
